@@ -8,6 +8,7 @@ setuptools = "*"
 wheel = "*"
 twine = "*"
 example-pkg = {editable = true, path = "."}
+cryptography = "*"
 
 [dev-packages]
 
